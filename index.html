@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KENDRA ALLIANCE - PUBG Mobile Team</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #0a0a0a;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* ===== Glowing Animation ===== */
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #ffcc00, 0 0 15px #ffcc00, 0 0 25px #ffcc00; }
+      50% { text-shadow: 0 0 20px #ffaa00, 0 0 40px #ffaa00, 0 0 60px #ffaa00; }
+      100% { text-shadow: 0 0 5px #ffcc00, 0 0 15px #ffcc00, 0 0 25px #ffcc00; }
+    }
+
+    @keyframes bgmove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background: #111;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 2px solid #ffcc00;
+    }
+    header h1 {
+      color: #ffcc00;
+      font-size: 2rem;
+      margin: 0;
+      animation: glow 2s infinite;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+      font-size: 0.9rem;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(-45deg, #0a0a0a, #1a1a1a, #111, #222);
+      background-size: 400% 400%;
+      animation: bgmove 15s ease infinite;
+      height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .hero h2 {
+      font-size: 2.2rem;
+      color: #ffcc00;
+      animation: glow 2s infinite;
+    }
+    .hero p {
+      font-size: 1rem;
+      max-width: 500px;
+    }
+    .btn-group {
+      margin-top: 20px;
+    }
+    .btn {
+      background: #ffcc00;
+      color: black;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 25px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 0.9rem;
+    }
+    .btn:hover {
+      background: #ffaa00;
+      transform: scale(1.05);
+    }
+
+    /* Sections */
+    .section {
+      padding: 40px 15px;
+      text-align: center;
+    }
+    .section h2 {
+      color: #ffcc00;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+      animation: glow 3s infinite;
+    }
+
+    /* Roster */
+    .roster {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .player-card {
+      background: #1a1a1a;
+      border: 2px solid #ffcc00;
+      border-radius: 15px;
+      padding: 15px;
+      width: 160px;
+      box-shadow: 0 0 20px rgba(255,204,0,0.5);
+      transition: 0.3s;
+    }
+    .player-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(255,204,0,0.8);
+    }
+    .player-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 12px;
+      border-top: 2px solid #ffcc00;
+      margin-top: 20px;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #ffcc00;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    /* ===== Mobile Responsive ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+      nav a {
+        font-size: 0.8rem;
+        margin: 0 5px;
+      }
+      .hero h2 {
+        font-size: 1.8rem;
+      }
+      .hero p {
+        font-size: 0.9rem;
+      }
+      .btn {
+        padding: 8px 18px;
+        font-size: 0.8rem;
+      }
+      .player-card {
+        width: 45%;
+        padding: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      nav a {
+        margin: 5px;
+      }
+      .hero {
+        height: 60vh;
+      }
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+      .hero p {
+        font-size: 0.85rem;
+      }
+      .player-card {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>KENDRA ALLIANCE (KDA)</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#team">Team</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>United by Battle, Powered by Alliance</h2>
+    <p>Official PUBG Mobile Team from Nepal | Competing & Creating History</p>
+    <div class="btn-group">
+      <button class="btn">Join Us</button>
+      <button class="btn">Watch Highlights</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>Kendra Alliance (KDA) is a PUBG Mobile Esports team from Nepal, founded to unite skilled players and dominate the battlegrounds. We compete in tournaments, create epic highlights, and build a community of passionate gamers.</p>
+  </section>
+
+  <!-- Team -->
+  <section id="team" class="section">
+    <h2>Our Team</h2>
+    <div class="roster">
+      <div class="player-card">
+        <img src="https://via.placeholder.com/200x200" alt="Player 1">
+        <h3>KDA • IGL</h3>
+        <p>In-game Leader</p>
+      </div>
+      <div class="player-card">
+        <img src="https://via.placeholder.com/200x200" alt="Player 2">
+        <h3>KDA • FRAGGER</h3>
+        <p>Main Attacker</p>
+      </div>
+      <div class="player-card">
+        <img src="https://via.placeholder.com/200x200" alt="Player 3">
+        <h3>KDA • SCOUT</h3>
+        <p>Map Control</p>
+      </div>
+      <div class="player-card">
+        <img src="https://via.placeholder.com/200x200" alt="Player 4">
+        <h3>KDA • SUPPORT</h3>
+        <p>Backline Saver</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="section">
+    <h2>Achievements</h2>
+    <p>🏆 Winner - Kendra Cup 2025</p>
+    <p>🥈 Top 5 - Nepal Scrims 2024</p>
+    <p>🔥 Ongoing - PMCO Qualifiers</p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <p>🎥 Coming soon: Our highlights, reels & montages will be added here!</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>📧 Email: teamkendraalliance@gmail.com</p>
+    <p>Follow us on: 
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">YouTube</a> | 
+      <a href="#">TikTok</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Kendra Alliance Esports. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
